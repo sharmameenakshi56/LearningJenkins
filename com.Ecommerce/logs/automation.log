@@ -1,0 +1,217 @@
+2026-02-05 13:04:28 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:04:29 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:04:33 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:04:44 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:04:47 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:04:50 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:04:52 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:04:56 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:04:56 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:04:56 INFO  com.Ecommerce.genericUtility.BaseTest -  Lending page displayed successfully 
+2026-02-05 13:04:59 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:05:00 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:05:00 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:07:43 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:07:44 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:07:48 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:07:57 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:07:58 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:07:58 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:07:59 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:08:01 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:08:01 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:08:06 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:08:08 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:08:08 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:08:08 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:08:08 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:08:12 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:08:14 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:08:14 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:08:17 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:08:17 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:08:18 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:08:19 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:15:14 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:15:15 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:15:19 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:15:25 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:15:27 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:15:27 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:15:28 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:15:30 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:15:30 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:15:33 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:15:36 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:15:36 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:15:36 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:15:36 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:15:37 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:15:39 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:15:39 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:15:44 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:15:44 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:15:45 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:15:46 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:23:37 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:23:38 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:23:42 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:23:46 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:23:48 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:23:48 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:23:49 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:23:51 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:23:51 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:23:54 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:23:58 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:23:58 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:23:58 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:23:58 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:24:00 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:24:02 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:24:02 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:24:08 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:24:08 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:24:08 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:24:09 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:25:11 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:25:11 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:25:15 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:25:26 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:25:26 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:25:26 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:25:26 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:25:26 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:25:28 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:25:28 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:25:34 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:25:34 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:25:35 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:25:36 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:30:34 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:30:35 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:30:39 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:30:44 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:30:44 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:30:44 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:30:44 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:30:45 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:30:47 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:30:47 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:30:52 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:30:52 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:30:52 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:30:53 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:31:59 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:32:00 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:32:04 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:32:09 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:32:11 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:32:11 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:32:12 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:32:13 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:32:13 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:32:16 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:32:20 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:32:20 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:32:20 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:32:20 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:32:21 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:32:23 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:32:23 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:32:28 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:32:28 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:32:28 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:32:29 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:34:13 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:34:14 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:34:18 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:34:23 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:34:25 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:34:25 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:34:26 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:34:28 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:34:29 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:34:32 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:34:37 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:34:37 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:34:37 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:34:37 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:34:38 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:34:41 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:34:41 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:34:48 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:34:48 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:34:48 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:34:49 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:45:28 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:45:29 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:45:29 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:45:36 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:45:36 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:45:40 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:45:40 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:45:40 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:45:40 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:45:40 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:45:41 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:45:43 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : loginFunctionality==========
+2026-02-05 13:45:43 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:45:44 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:45:44 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:45:44 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:45:47 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:45:47 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:45:48 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:45:49 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:45:49 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:45:49 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:45:49 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:49:14 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:49:14 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:49:19 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:49:26 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:49:26 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:49:26 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:49:26 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:49:27 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:49:30 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:49:30 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:49:34 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:49:34 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:49:34 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:49:35 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:49:45 INFO  com.Ecommerce.genericUtility.BaseTest - edge browser launched Successfully✔
+2026-02-05 13:49:50 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:49:50 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:49:50 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:49:50 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:49:51 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:49:53 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:49:53 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:49:58 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:49:58 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:49:58 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:49:59 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:53:12 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:53:12 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:54:27 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:54:27 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:54:31 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:54:35 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:54:35 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : addToCart==========
+2026-02-05 13:54:35 INFO  com.Ecommerce.genericUtility.BaseTest -  Landing page displayed successfully 
+2026-02-05 13:54:35 INFO  com.Ecommerce.genericUtility.BaseTest - landing page displayed
+2026-02-05 13:54:36 INFO  com.Ecommerce.genericUtility.BaseTest - login page displayed
+2026-02-05 13:54:39 INFO  com.Ecommerce.genericUtility.BaseTest - login sucessfully
+2026-02-05 13:54:39 INFO  com.Ecommerce.genericUtility.BaseTest - Loged in succesfully
+2026-02-05 13:54:46 INFO  com.Ecommerce.genericUtility.BaseTest - Product add to cart successfully
+2026-02-05 13:54:46 INFO  com.Ecommerce.genericUtility.BaseTest - browser closed successfully
+2026-02-05 13:54:46 INFO  com.Ecommerce.genericUtility.BaseTest - Database closed successfully
+2026-02-05 13:54:47 INFO  com.Ecommerce.genericUtility.BaseTest - Server closed successfully
+2026-02-05 13:56:19 INFO  com.Ecommerce.genericUtility.BaseTest - server connected successfully
+2026-02-05 13:56:20 INFO  com.Ecommerce.genericUtility.BaseTest - database connected successfully
+2026-02-05 13:56:23 INFO  com.Ecommerce.genericUtility.BaseTest - chrome browser launched Successfully✔
+2026-02-05 13:56:28 INFO  com.Ecommerce.genericUtility.BaseTest - Application launched successfully✔
+2026-02-05 13:56:29 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : registerFunctionality==========
+2026-02-05 13:56:52 INFO  com.Ecommerce.genericUtility.BaseTest - ====== Test Started : registerFunctionality==========

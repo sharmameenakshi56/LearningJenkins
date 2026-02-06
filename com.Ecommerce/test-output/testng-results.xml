@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="4" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[server connected successfully]]>
+    </line>
+    <line>
+      <![CDATA[database connected successfully]]>
+    </line>
+    <line>
+      <![CDATA[chrome browser launched Successfully✔]]>
+    </line>
+    <line>
+      <![CDATA[browser closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[Database closed successfully]]>
+    </line>
+    <line>
+      <![CDATA[Server closed successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-02-05T13:54:27 IST" name="Suite" finished-at="2026-02-05T13:54:46 IST" duration-ms="19136">
+    <groups>
+      <group name="FT">
+        <method signature="AddToCartFunctionalityTest.addToCart()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" name="addToCart" class="com.Ecommerce.AddToCart.AddToCartFunctionalityTest"/>
+      </group> <!-- FT -->
+    </groups>
+    <test started-at="2026-02-05T13:54:27 IST" name="Test" finished-at="2026-02-05T13:54:46 IST" duration-ms="19136">
+      <class name="com.Ecommerce.AddToCart.AddToCartFunctionalityTest">
+        <test-method is-config="true" signature="connectingServer()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:27 IST" name="connectingServer" finished-at="2026-02-05T13:54:27 IST" duration-ms="600" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[server connected successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingServer -->
+        <test-method is-config="true" signature="connectingDatabase()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:27 IST" name="connectingDatabase" finished-at="2026-02-05T13:54:27 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[database connected successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- connectingDatabase -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:27 IST" name="setUp" finished-at="2026-02-05T13:54:35 IST" duration-ms="7893" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[chrome browser launched Successfully✔]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:35 IST" name="beforeMethod" finished-at="2026-02-05T13:54:35 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.Ecommerce.AddToCart.AddToCartFunctionalityTest.addToCart()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="addToCart()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:35 IST" name="addToCart" finished-at="2026-02-05T13:54:46 IST" duration-ms="10793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:46 IST" name="tearDown" finished-at="2026-02-05T13:54:46 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[browser closed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="closeDatabase()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:46 IST" name="closeDatabase" finished-at="2026-02-05T13:54:46 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Database closed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeDatabase -->
+        <test-method is-config="true" signature="closeServer()[pri:0, instance:com.Ecommerce.AddToCart.AddToCartFunctionalityTest@73194df]" started-at="2026-02-05T13:54:47 IST" name="closeServer" finished-at="2026-02-05T13:54:47 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Server closed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- closeServer -->
+      </class> <!-- com.Ecommerce.AddToCart.AddToCartFunctionalityTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
